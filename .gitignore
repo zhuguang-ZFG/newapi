@@ -1,0 +1,11 @@
+﻿.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+_*.txt
+*.bak
